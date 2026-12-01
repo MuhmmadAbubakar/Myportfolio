@@ -358,7 +358,9 @@ html[data-theme="light"] .theme-toggle-moon {
 .section {
   padding-block: 86px;
   border-bottom: 1px solid var(--line-1);
-  scroll-margin-top: 8px;
+  /* Anchor jumps land the section below the sticky header (88px
+   * tall) with a little breathing room, instead of tucked under it. */
+  scroll-margin-top: 104px;
 }
 .section-intro {
   display: flex;
