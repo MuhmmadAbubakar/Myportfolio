@@ -39,6 +39,8 @@ The Projects section features five projects: CampusVerse, a virtual open world 3
 
 Beyond the portfolio, FrostBoard is a separate chess analysis site built in November 2026. You can play against Wren, a winter owl coach bot, or paste a PGN for a free game review with accuracy scores and move labels. It is live at https://frostboard.netlify.app/ and the code is at https://github.com/MuhmmadAbubakar/wintrchess. The o1e Mortgage entry uses a clearly labelled HTML/CSS dashboard illustration based on the supplied visual reference; it does not claim authorship of the GoHighLevel platform or expose a private dashboard link.
 
+Also beyond the portfolio, Chessy is his first game, released under his game brand Playground of Pixels. It is a downloadable chess game on itch.io at https://abmu2713.itch.io/chessy.
+
 ## Hosting
 
 ### Netlify
