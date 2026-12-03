@@ -21,7 +21,7 @@ npm run build
 npm run preview
 ```
 
-The production site is generated in `dist/`. No server or translation service is needed; the only client-side JavaScript is the small Testimonials “See more” toggle.
+The production site is generated in `dist/`. No server or translation service is needed. Client-side JavaScript is small and self-hosted: the theme toggle, the scroll reveal animations, the expanding project rows, the Testimonials “See more” toggle, the animated Vanta background, and the chat widget, which answers visitors through a Netlify Function.
 
 ## Content and languages
 
@@ -33,7 +33,7 @@ The production site is generated in `dist/`. No server or translation service is
 
 English is at `/`, Urdu at `/ur/`, Spanish at `/es/`, and Japanese at `/ja/`. The translated pages are still published at those paths, with translated metadata and alternate-language links, but there is no language switcher in the header. Urdu uses a right-to-left layout and a self-hosted Noto Naskh Arabic font. Japanese fonts are also self-hosted.
 
-Experience descriptions are based on the supplied roles. Hashturn is listed as a Senior role with Agentic AI and GoHighLevel workflow work, and o1e Mortgage as Agency Admin for 8 months on GoHighLevel. The About section presents the work as a GoHighLevel AI Operator: CRM, workflows, and AI automation. The hero “Experience Across” strip is a scrolling marquee of the three companies where he has worked: Hashturn, o1e Mortgage, and HL Pro Tools. The Testimonials section shows the 4 strongest of the 10 supplied 5-star client reviews first, with a “See more” button revealing the remaining 6. All 10 reviews are quoted in English in every language, without reviewer names. None were supplied with the reviews. No employment dates, performance statistics, or unverified GitHub projects are included. The contact button opens the visitor’s email app to `m.abubakarmughal23@gmail.com`.
+Experience descriptions are based on the supplied roles. Hashturn is listed as a Senior role with Agentic AI and GoHighLevel workflow work, and o1e Mortgage as Agency Admin for 8 months on GoHighLevel. The About section presents the work broadly across web development, automation, and AI, with GoHighLevel as one part of it. The hero “Experience Across” strip is a scrolling marquee of the three companies where he has worked: Hashturn, o1e Mortgage, and HL Pro Tools. The Testimonials section shows the 4 strongest of the 10 supplied 5-star client reviews first, with a “See more” button revealing the remaining 6. All 10 reviews are quoted in English in every language, without reviewer names. None were supplied with the reviews. No employment dates, performance statistics, or unverified GitHub projects are included. The contact button opens the visitor’s email app to `m.abubakarmughal23@gmail.com`.
 
 The Projects section features five projects: CampusVerse, a virtual open world 3D campus for students, Hash Movies with a captured homepage preview and a live website link, o1e Mortgage's GoHighLevel work, Hermes, a local AI agent, and Daily Report Automation built with Power Automate at Hashturn.
 
