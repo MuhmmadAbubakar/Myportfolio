@@ -35,6 +35,7 @@ const locale = languages.find((item) => item.code === lang) ?? languages[0]
       <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site)} />
     </>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title ?? t.title} />
