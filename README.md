@@ -30,6 +30,7 @@ The production site is generated in `dist/`. No server or translation service is
 - `src/data/projects.ts`: translated project descriptions and the Hash Movies live link.
 - `src/components/`: shared page sections.
 - `src/styles/`: responsive styles, theme tokens, and Urdu/Japanese typography.
+- `public/`: static files served as-is, including the favicon, the Apple touch icon, `og-image.png` (the 1200 by 630 social preview image referenced by the Open Graph and Twitter meta tags), the self-hosted fonts, and the external scripts the pages load.
 
 English is at `/`, Urdu at `/ur/`, Spanish at `/es/`, and Japanese at `/ja/`. The translated pages are still published at those paths, with translated metadata and alternate-language links, but there is no language switcher in the header. Urdu uses a right-to-left layout and a self-hosted Noto Naskh Arabic font. Japanese fonts are also self-hosted.
 
