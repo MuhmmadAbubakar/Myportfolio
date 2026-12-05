@@ -55,7 +55,7 @@ For a Git-connected deployment, commit this portfolio directory as the repositor
 
 Netlify installs dependencies and builds the site before publishing. It automatically supplies the production URL for canonical links and the sitemap; set `SITE_URL` if you need to override that origin.
 
-For a manual deployment, run `npm run build`, then upload the **`dist` folder** to your existing site's Deploys page. `index.html` must be at the top level of the uploaded folder, alongside `_astro`, `fonts`, and the `ur`, `es`, and `ja` folders. Uploading the source folder or `public` folder does not build the Astro pages and can produce Netlify's default 404. The prepared `netlify-deploy.zip` contains the built files with `index.html` at the archive root; rebuild and recreate the ZIP after future changes.
+For a manual deployment, run `npm run build`, then upload the **`dist` folder** to your existing site's Deploys page. `index.html` must be at the top level of the uploaded folder, alongside `_astro`, `fonts`, and the `ur`, `es`, and `ja` folders. Uploading the source folder or `public` folder does not build the Astro pages and can produce Netlify's default 404. For a manual deployment as a ZIP, zip the contents of `dist` so `index.html` is at the archive root, then upload that archive on the Deploys page. Rebuild and recreate the ZIP after future changes.
 
 If you instead deploy the parent `Movie website` repository, its existing Netlify configuration targets `SR_Stodio-main`. That separate repository must use `tomoshibi-main` as its base directory to build this portfolio. The configuration in this portfolio assumes this folder is the repository root.
 
