@@ -327,7 +327,7 @@ html[data-theme="light"] .theme-toggle-moon {
   align-items: center;
   gap: 16px;
   padding-inline: 8px;
-  color: #b8b8b3;
+  color: var(--fg-2);
   font-size: 22px;
   font-weight: 600;
   letter-spacing: -0.7px;
