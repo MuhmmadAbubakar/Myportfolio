@@ -64,6 +64,9 @@
       open ? CLOSE_LABEL : OPEN_LABEL,
     )
     if (open) input.focus()
+    // Closing hides the panel, so focus returns to the toggle instead
+    // of being left on the now-hidden close button or input.
+    else toggle.focus()
   }
 
   toggle.addEventListener('click', () => setOpen(panel.hidden))
