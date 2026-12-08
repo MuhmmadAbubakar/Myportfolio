@@ -132,6 +132,9 @@
 
     const typing = document.createElement('div')
     typing.className = 'chat-message chat-message-assistant chat-typing'
+    // role="status" so the label is actually announced: aria-label on a
+    // plain div is ignored by screen readers.
+    typing.setAttribute('role', 'status')
     typing.setAttribute('aria-label', TYPING_LABEL)
     for (let i = 0; i < 3; i += 1) {
       const dot = document.createElement('span')
