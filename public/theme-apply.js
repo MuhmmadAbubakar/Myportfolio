@@ -6,5 +6,7 @@
 try {
   if (localStorage.getItem('portfolio-theme') === 'light') {
     document.documentElement.setAttribute('data-theme', 'light')
+    var meta = document.querySelector('meta[name="theme-color"]')
+    if (meta) meta.setAttribute('content', '#f5f3ee')
   }
 } catch (e) {}
