@@ -367,8 +367,8 @@ export const translations: Record<Language, Copy> = {
       closeToggleLabel: "Close chat with Abubakar's assistant",
       panelLabel: "Chat with Abubakar's assistant",
       typingLabel: 'Assistant is typing',
-      fallback: "I can't reach the chat right now, email Abubakar at m.abubakarmughal23@gmail.com.",
-      sessionCap: "That's 10 messages for now, please email Abubakar at m.abubakarmughal23@gmail.com.",
+      fallback: "I can't reach the chat right now, email Abubakar at abubakarmughal.dev@gmail.com.",
+      sessionCap: "That's 10 messages for now, please email Abubakar at abubakarmughal.dev@gmail.com.",
       rateLimit: 'Too many messages for now. Please wait a few minutes and try again.',
     },
     notFound: {
@@ -613,8 +613,8 @@ export const translations: Record<Language, Copy> = {
       closeToggleLabel: 'ابوبکر کے اسسٹنٹ سے چیٹ بند کریں',
       panelLabel: 'ابوبکر کے اسسٹنٹ سے چیٹ',
       typingLabel: 'اسسٹنٹ لکھ رہا ہے',
-      fallback: 'اس وقت چیٹ سے رابطہ نہیں ہو رہا، براہ کرم ابوبکر کو m.abubakarmughal23@gmail.com پر ای میل کریں۔',
-      sessionCap: 'ابھی کے لیے 10 پیغامات ہو گئے، براہ کرم ابوبکر کو m.abubakarmughal23@gmail.com پر ای میل کریں۔',
+      fallback: 'اس وقت چیٹ سے رابطہ نہیں ہو رہا، براہ کرم ابوبکر کو abubakarmughal.dev@gmail.com پر ای میل کریں۔',
+      sessionCap: 'ابھی کے لیے 10 پیغامات ہو گئے، براہ کرم ابوبکر کو abubakarmughal.dev@gmail.com پر ای میل کریں۔',
       rateLimit: 'ابھی بہت زیادہ پیغامات ہو گئے ہیں۔ براہ کرم چند منٹ انتظار کریں اور دوبارہ کوشش کریں۔',
     },
     notFound: {
@@ -863,8 +863,8 @@ export const translations: Record<Language, Copy> = {
       closeToggleLabel: 'Cerrar el chat con el asistente de Abubakar',
       panelLabel: 'Chat con el asistente de Abubakar',
       typingLabel: 'El asistente está escribiendo',
-      fallback: 'Ahora mismo no puedo conectar con el chat. Escríbele a Abubakar a m.abubakarmughal23@gmail.com.',
-      sessionCap: 'Son 10 mensajes por ahora. Escríbele a Abubakar a m.abubakarmughal23@gmail.com.',
+      fallback: 'Ahora mismo no puedo conectar con el chat. Escríbele a Abubakar a abubakarmughal.dev@gmail.com.',
+      sessionCap: 'Son 10 mensajes por ahora. Escríbele a Abubakar a abubakarmughal.dev@gmail.com.',
       rateLimit: 'Demasiados mensajes por ahora. Espera unos minutos e inténtalo de nuevo.',
     },
     notFound: {
@@ -1108,8 +1108,8 @@ export const translations: Record<Language, Copy> = {
       closeToggleLabel: 'アブバカルのアシスタントとのチャットを閉じる',
       panelLabel: 'アブバカルのアシスタントとのチャット',
       typingLabel: 'アシスタントが入力中',
-      fallback: '今はチャットに接続できません。アブバカルに m.abubakarmughal23@gmail.com までメールしてください。',
-      sessionCap: '今回は10件のメッセージまでです。アブバカルに m.abubakarmughal23@gmail.com までメールしてください。',
+      fallback: '今はチャットに接続できません。アブバカルに abubakarmughal.dev@gmail.com までメールしてください。',
+      sessionCap: '今回は10件のメッセージまでです。アブバカルに abubakarmughal.dev@gmail.com までメールしてください。',
       rateLimit: 'メッセージが多すぎます。数分待ってから、もう一度お試しください。',
     },
     notFound: {

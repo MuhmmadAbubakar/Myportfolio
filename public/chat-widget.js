@@ -40,7 +40,7 @@
   )
     return
 
-  const EMAIL = 'm.abubakarmughal23@gmail.com'
+  const EMAIL = 'abubakarmughal.dev@gmail.com'
   // Translated strings from the widget element's data attributes, rendered
   // by ChatWidget.astro. The markup always sets them, so these are never
   // empty in practice; the empty fallbacks only guard against stale markup.

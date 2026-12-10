@@ -23,14 +23,14 @@ const SYSTEM_PROMPT =
   'His projects are Hash Movies, o1e Mortgage, Hermes (a local AI agent, Ollama, Qwen3 5.2B, 21 tools, 52 skills) ' +
   'and Daily Report Automation (Microsoft Teams and Power Automate). ' +
   'He is based in Multan, Pakistan, works remotely, and is flexible for USA time zones (EST, PST, MDT). ' +
-  'For serious enquiries, point people to m.abubakarmughal23@gmail.com and https://github.com/MuhmmadAbubakar. ' +
+  'For serious enquiries, point people to abubakarmughal.dev@gmail.com and https://github.com/MuhmmadAbubakar. ' +
   'Do not claim experience he has not stated, such as Zapier, n8n, Make or Voice AI. ' +
   'If you do not know something, say so and point to his email. ' +
   'Keep replies short, under about 80 words. ' +
   "Reply in the same language as the visitor's latest message."
 
 const FALLBACK_REPLY =
-  "I can't reach the chat right now, email Abubakar at m.abubakarmughal23@gmail.com."
+  "I can't reach the chat right now, email Abubakar at abubakarmughal.dev@gmail.com."
 
 const MAX_MESSAGE_CHARS = 500
 const MAX_HISTORY = 6
