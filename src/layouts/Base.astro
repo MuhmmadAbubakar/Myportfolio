@@ -50,6 +50,8 @@ const locale = languages.find((item) => item.code === lang) ?? languages[0]
     <meta property="og:locale" content={locale.locale} />
     {languages.filter((item) => item.code !== lang).map((item) => <meta property="og:locale:alternate" content={item.locale} />)}
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? t.title} />
+    <meta name="twitter:description" content={description ?? t.description} />
     <meta name="twitter:image" content={new URL('/og-image.png', Astro.site)} />
     <meta name="twitter:image:alt" content={title ?? t.title} />
     <link rel="stylesheet" href="/fonts/fonts.css" />
