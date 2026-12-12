@@ -262,8 +262,15 @@ export const translations: Record<Language, Copy> = {
     certificates: {
       label: '06 / CERTIFICATES',
       heading: 'Learning, completed.',
-      intro: 'Three courses I finished, and what each one taught me.',
+      intro: 'Four courses I finished, and what each one taught me.',
       items: [
+        {
+          title: 'HighLevel Certified Admin',
+          issuer: 'HighLevel',
+          date: 'October 2025',
+          type: 'Verified certification',
+          note: 'Verified GoHighLevel admin certification covering agency and sub-account setup, workflows, funnels, calendars, pipelines and CRM management.',
+        },
         {
           title: 'Build a Website using an API with HTML, JavaScript, and JSON',
           issuer: 'Coursera',
@@ -512,8 +519,15 @@ export const translations: Record<Language, Copy> = {
     certificates: {
       label: '۰۶ / اسناد',
       heading: 'مکمل کی گئی تعلیم۔',
-      intro: 'تین کورس مکمل کیے، اور ہر ایک سے کیا سیکھا۔',
+      intro: 'چار کورس مکمل کیے، اور ہر ایک سے کیا سیکھا۔',
       items: [
+        {
+          title: 'HighLevel Certified Admin',
+          issuer: 'HighLevel',
+          date: 'اکتوبر 2025',
+          type: 'تصدیق شدہ سرٹیفکیٹ',
+          note: 'GoHighLevel ایڈمن کی تصدیق شدہ سند، جس میں ایجنسی اور سب اکاؤنٹ سیٹ اپ، ورک فلو، فنل، کیلنڈر، پائپ لائن اور CRM شامل ہیں۔',
+        },
         {
           title: 'Build a Website using an API with HTML, JavaScript, and JSON',
           issuer: 'Coursera',
@@ -758,8 +772,15 @@ export const translations: Record<Language, Copy> = {
     certificates: {
       label: '06 / CERTIFICADOS',
       heading: 'Aprendizaje completado.',
-      intro: 'Tres cursos que terminé y lo que me enseñó cada uno.',
+      intro: 'Cuatro cursos que terminé y lo que me enseñó cada uno.',
       items: [
+        {
+          title: 'HighLevel Certified Admin',
+          issuer: 'HighLevel',
+          date: 'octubre de 2025',
+          type: 'Certificación verificada',
+          note: 'Certificación verificada de administrador de GoHighLevel: configuración de agencia y subcuentas, flujos, embudos, calendarios, pipelines y CRM.',
+        },
         {
           title: 'Build a Website using an API with HTML, JavaScript, and JSON',
           issuer: 'Coursera',
@@ -1007,8 +1028,15 @@ export const translations: Record<Language, Copy> = {
     certificates: {
       label: '06 / 修了証',
       heading: '学びを、最後まで。',
-      intro: '修了した3つのコースと、それぞれから学んだこと。',
+      intro: '修了した4つのコースと、それぞれから学んだこと。',
       items: [
+        {
+          title: 'HighLevel Certified Admin',
+          issuer: 'HighLevel',
+          date: '2025年10月',
+          type: '認定資格',
+          note: 'GoHighLevel管理者の認定資格。エージェンシーとサブアカウント設定、ワークフロー、ファネル、カレンダー、パイプライン、CRM管理を修了。',
+        },
         {
           title: 'Build a Website using an API with HTML, JavaScript, and JSON',
           issuer: 'Coursera',
